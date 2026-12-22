@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/27321391/README.md)
-# SHP Outlook Sync Deployment Package
+# Smarthandwerk Pro Outlook Sync Deployment Package
 
 ## Wichtiger Hinweis
 
